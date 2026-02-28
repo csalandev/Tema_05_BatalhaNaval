@@ -1,0 +1,8 @@
+# Executáveis
+*.exe
+
+# Arquivos objeto
+*.o
+
+# Configuração do VS Code
+.vscode/
